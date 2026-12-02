@@ -1,0 +1,10 @@
+PS1='\[\e[1;38;5;182m\]\W \[\e[1;36m\]❯ \[\e[0m\]'
+alias ll='ls -la --color=auto'
+alias gs='git status'
+alias ga='git add'
+alias gcm='git commit -m'
+alias gp='git push'
+alias gc='cc -Wall -Wextra -Werror'
+alias nn='norminette'
+alias vg='valgrind --leak-check=full --show-leak-kinds=all'
+echo -e "\e[1;38;5;182m⚔  Bienvenue, $USER ⚔\e[0m"
